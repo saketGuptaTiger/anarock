@@ -1,0 +1,18 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.mypy_cache/
+
+# Git / IDE
+.git/
+.gitignore
+.cursor/
+
+# Local artifacts (retrained at runtime)
+models/artifacts/
+
+# Docs / agent output
+agent-tools/
